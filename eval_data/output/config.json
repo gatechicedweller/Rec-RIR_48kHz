@@ -1,0 +1,9 @@
+{
+    "config": "config/Rec-RIR.toml",
+    "ckpt": "runs/experiment3/ckpt/best.tar",
+    "input_path": "eval_data/reverb",
+    "output_path": "eval_data/output",
+    "device": "cuda:0",
+    "gt_path": null,
+    "manifest": "eval_data/manifest.json"
+}

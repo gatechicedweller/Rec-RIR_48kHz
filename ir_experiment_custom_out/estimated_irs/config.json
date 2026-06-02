@@ -1,0 +1,7 @@
+{
+    "config": "/workspace/Rec-RIR_assignment/Rec-RIR/config/Rec-RIR.toml",
+    "ckpt": "/workspace/Rec-RIR_assignment/runs/experiment5/ckpt/best.tar",
+    "input_path": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet",
+    "output_path": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/estimated_irs",
+    "device": "cuda:0"
+}

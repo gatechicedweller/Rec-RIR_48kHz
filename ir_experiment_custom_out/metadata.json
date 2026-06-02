@@ -1,0 +1,331 @@
+[
+  {
+    "pair_id": "pair_0000",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_office_0_0_2.wav",
+    "ir_name": "air_office_0_0_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/cheh-Ta_na_li-Wu_pen_ji-lon.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0000.wav"
+  },
+  {
+    "pair_id": "pair_0001",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hfrp_1_1.wav",
+    "ir_name": "air_phone_stairway1_hfrp_1_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Bie_yuan_zhong-Mei_fei-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0001.wav"
+  },
+  {
+    "pair_id": "pair_0002",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hhp_3_1.wav",
+    "ir_name": "air_phone_lecutre1_hhp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Bie_yuan_zhong-Mei_fei-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0002.wav"
+  },
+  {
+    "pair_id": "pair_0003",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_meeting_1_1_2.wav",
+    "ir_name": "air_meeting_1_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Shui_dian_feng-Xi_shi-nacta-jh.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0003.wav"
+  },
+  {
+    "pair_id": "pair_0004",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_3_120_mls.wav",
+    "ir_name": "air_stairway_0_1_3_120_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Shui_dian_feng-Xi_shi-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0004.wav"
+  },
+  {
+    "pair_id": "pair_0005",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_lecture_0_0_4.wav",
+    "ir_name": "air_lecture_0_0_4.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Shuo_shen_me-Qiu_jin-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0005.wav"
+  },
+  {
+    "pair_id": "pair_0006",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hhp_1_2.wav",
+    "ir_name": "air_phone_lecutre1_hhp_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Tian_di_tai-Er_jin_gong-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0006.wav"
+  },
+  {
+    "pair_id": "pair_0007",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_1_1_3_15_mls.wav",
+    "ir_name": "air_stairway_1_1_3_15_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Ting_gong_e-Tai_zhen_wai-nacta-jh.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0007.wav"
+  },
+  {
+    "pair_id": "pair_0008",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_lecture_0_0_2.wav",
+    "ir_name": "air_lecture_0_0_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Ting_gong_e-Tai_zhen_wai-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0008.wav"
+  },
+  {
+    "pair_id": "pair_0009",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecture2_hhp_2_2.wav",
+    "ir_name": "air_phone_lecture2_hhp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Wang_chun_e-San_niang_jiao-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0009.wav"
+  },
+  {
+    "pair_id": "pair_0010",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_3_0_mls.wav",
+    "ir_name": "air_stairway_0_1_3_0_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Wei_kai_yan-Dou_e_yuan-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0010.wav"
+  },
+  {
+    "pair_id": "pair_0011",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_1_1_1_120_mls.wav",
+    "ir_name": "air_stairway_1_1_1_120_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Wei_kai_yan-Dou_e_yuan-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0011.wav"
+  },
+  {
+    "pair_id": "pair_0012",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hfrp_2_1.wav",
+    "ir_name": "air_phone_stairway1_hfrp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Xiao_luan_ying-Kan_yu_xun-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0012.wav"
+  },
+  {
+    "pair_id": "pair_0013",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_booth_0_1_1.wav",
+    "ir_name": "air_booth_0_1_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Xiu_hong_qi-Jiang_jie-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0013.wav"
+  },
+  {
+    "pair_id": "pair_0014",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_3_120_mls.wav",
+    "ir_name": "air_stairway_0_1_3_120_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_Yu_huan-Tai_zhen_wai_zhuan-lon.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0014.wav"
+  },
+  {
+    "pair_id": "pair_0015",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hfrp_2_1.wav",
+    "ir_name": "air_phone_stairway1_hfrp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nacta-T-jh.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0015.wav"
+  },
+  {
+    "pair_id": "pair_0016",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hhp_1_1.wav",
+    "ir_name": "air_phone_lecutre1_hhp_1_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nacta-T.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0016.wav"
+  },
+  {
+    "pair_id": "pair_0017",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_meeting_1_1_2.wav",
+    "ir_name": "air_meeting_1_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nlgx-S1.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0017.wav"
+  },
+  {
+    "pair_id": "pair_0018",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_1_165_mls.wav",
+    "ir_name": "air_stairway_0_1_1_165_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nlgx-S2.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0018.wav"
+  },
+  {
+    "pair_id": "pair_0019",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway4_hhp_1_2.wav",
+    "ir_name": "air_phone_stairway4_hhp_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nlgx-S3.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0019.wav"
+  },
+  {
+    "pair_id": "pair_0020",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_office1_hhp_1_2.wav",
+    "ir_name": "air_phone_office1_hhp_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nlgx-S4.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0020.wav"
+  },
+  {
+    "pair_id": "pair_0021",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_1_1_1_30_mls.wav",
+    "ir_name": "air_stairway_1_1_1_30_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yang_yu_huan-Tai_zhen_wai_zhuan-nlgx-S5.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0021.wav"
+  },
+  {
+    "pair_id": "pair_0022",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_office_1_0_2.wav",
+    "ir_name": "air_office_1_0_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yi_sha_shi-Suo_lin_nang-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0022.wav"
+  },
+  {
+    "pair_id": "pair_0023",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_meeting_0_0_5.wav",
+    "ir_name": "air_meeting_0_0_5.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yi_sha_shi-Suo_lin_nang-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0023.wav"
+  },
+  {
+    "pair_id": "pair_0024",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hhp_3_1.wav",
+    "ir_name": "air_phone_stairway1_hhp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-You_He_hou-He_hou_ma_dian-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0024.wav"
+  },
+  {
+    "pair_id": "pair_0025",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway4_hhp_2_2.wav",
+    "ir_name": "air_phone_stairway4_hhp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/daeh-Yuan_yang_jian-Hong_lou_er-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0025.wav"
+  },
+  {
+    "pair_id": "pair_0026",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecture2_hhp_1_1.wav",
+    "ir_name": "air_phone_lecture2_hhp_1_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafeh-Bi_yun_tian-Xi_xiang_ji01-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0026.wav"
+  },
+  {
+    "pair_id": "pair_0027",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_lecture_0_1_6.wav",
+    "ir_name": "air_lecture_0_1_6.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafeh-Bi_yun_tian-Xi_xiang_ji02-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0027.wav"
+  },
+  {
+    "pair_id": "pair_0028",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hhp_2_1.wav",
+    "ir_name": "air_phone_stairway1_hhp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafeh-Mo_lai_you-Liu_yue_xue-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0028.wav"
+  },
+  {
+    "pair_id": "pair_0029",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_meeting_hfrp_2_2.wav",
+    "ir_name": "air_phone_meeting_hfrp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafeh-Wo_zhe_li-Yu_zhou_feng-nacta-jh.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0029.wav"
+  },
+  {
+    "pair_id": "pair_0030",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_meeting_1_1_1.wav",
+    "ir_name": "air_meeting_1_1_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafeh-Wo_zhe_li-Yu_zhou_feng-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0030.wav"
+  },
+  {
+    "pair_id": "pair_0031",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway1_hfrp_2_1.wav",
+    "ir_name": "air_phone_stairway1_hfrp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dafspd-Xiao_jie_ya-Hong_niang-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0031.wav"
+  },
+  {
+    "pair_id": "pair_0032",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway4_hhp_3_1.wav",
+    "ir_name": "air_phone_stairway4_hhp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dagbz-Feng_xiao_xiao-Yang_men_nv_jiang-lon.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0032.wav"
+  },
+  {
+    "pair_id": "pair_0033",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_1_105_mls.wav",
+    "ir_name": "air_stairway_0_1_1_105_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/dahd-Wo_xiao_jie-Hong_niang-ustb.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0033.wav"
+  },
+  {
+    "pair_id": "pair_0034",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hfrp_2_2.wav",
+    "ir_name": "air_phone_lecutre1_hfrp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Bei_jiu_chan-Chun_gui_men01-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0034.wav"
+  },
+  {
+    "pair_id": "pair_0035",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_office1_hhp_2_1.wav",
+    "ir_name": "air_phone_office1_hhp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Bei_jiu_chan-Chun_gui_men02-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0035.wav"
+  },
+  {
+    "pair_id": "pair_0036",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_meeting_0_0_1.wav",
+    "ir_name": "air_meeting_0_0_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Bei_jiu_chan-Chun_gui_men03-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0036.wav"
+  },
+  {
+    "pair_id": "pair_0037",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_meeting_hhp_2_2.wav",
+    "ir_name": "air_phone_meeting_hhp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie-nacta-T-jh.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0037.wav"
+  },
+  {
+    "pair_id": "pair_0038",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_1_1_1_45_mls.wav",
+    "ir_name": "air_stairway_1_1_1_45_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie-nacta-T.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0038.wav"
+  },
+  {
+    "pair_id": "pair_0039",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_office1_hhp_3_1.wav",
+    "ir_name": "air_phone_office1_hhp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie-nlgx-S1.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0039.wav"
+  },
+  {
+    "pair_id": "pair_0040",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway3_hfrp_2_1.wav",
+    "ir_name": "air_phone_stairway3_hfrp_2_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie-nlgx-S2.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0040.wav"
+  },
+  {
+    "pair_id": "pair_0041",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_meeting_hfrp_1_2.wav",
+    "ir_name": "air_phone_meeting_hfrp_1_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie-nlgx-S3.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0041.wav"
+  },
+  {
+    "pair_id": "pair_0042",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_stairway2_hhp_2_2.wav",
+    "ir_name": "air_phone_stairway2_hhp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie_ji01-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0042.wav"
+  },
+  {
+    "pair_id": "pair_0043",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_office1_hhp_2_2.wav",
+    "ir_name": "air_phone_office1_hhp_2_2.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie_ji02-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0043.wav"
+  },
+  {
+    "pair_id": "pair_0044",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hfrp_3_1.wav",
+    "ir_name": "air_phone_lecutre1_hfrp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Kan_dai_wang-Ba_wang_bie_ji03-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0044.wav"
+  },
+  {
+    "pair_id": "pair_0045",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_phone_lecutre1_hfrp_3_1.wav",
+    "ir_name": "air_phone_lecutre1_hfrp_3_1.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Qing_chen_qi-Shi_yu_zhuo-qm.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0045.wav"
+  },
+  {
+    "pair_id": "pair_0046",
+    "ir_path": "/workspace/Rec-RIR_assignment/dataset/rirs_real/air_stairway_0_1_2_105_mls.wav",
+    "ir_name": "air_stairway_0_1_2_105_mls.wav",
+    "audio_file": "/workspace/Rec-RIR_assignment/dataset/audio/chinese/danbz-Shi_ting_de-Ba_wang_bie-nacta.wav",
+    "wet_file": "/workspace/Rec-RIR_assignment/ir_experiment_custom_out/wet/pair_0046.wav"
+  }
+]

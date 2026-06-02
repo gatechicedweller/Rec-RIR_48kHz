@@ -1,0 +1,4 @@
+/workspace/Rec-RIR_assignment/dataset/noise/black_noise.wav
+/workspace/Rec-RIR_assignment/dataset/noise/bright_noise.wav
+/workspace/Rec-RIR_assignment/dataset/noise/brown_noise.wav
+/workspace/Rec-RIR_assignment/dataset/noise/white_noise.wav

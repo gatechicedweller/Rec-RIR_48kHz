@@ -1,0 +1,578 @@
+====================================================================
+Rec-RIR Dataset Audit
+  TARGET_SR    = 44100 Hz
+  hop_len      = 512 samples
+  CTF_LEN      = 120 taps
+  CTF window   = 120 × 512 / 44100 = 1.393 s
+====================================================================
+
+────────────────────────────────────────────────────────────
+RIRs — TRAIN   (config/train_rir.txt)
+────────────────────────────────────────────────────────────
+  Total in list: 2449   Sampled: 500
+  On-disk sample rates:
+     44100 Hz    459 files  (91.8%)  ✓
+    unknown Hz     41 files  (8.2%)  ✗ WRONG
+
+  RT60 T20 (s): no data
+  RT60 > CTF window (1.393s):  0 / 0  (0.0%)
+
+  File duration (s):
+    n=459  mean=0.000  std=0.000
+    min=0.000  p5=0.000  p25=0.000  median=0.000  p75=0.000  p95=0.000  max=0.000
+
+  Files with issues: 500 / 500
+    [  40x]  load error:
+    [   6x]  peak at 13300.0% through file — unusually late
+    [   5x]  peak at 24400.0% through file — unusually late
+    [   5x]  peak at 8700.0% through file — unusually late
+    [   4x]  peak at 12700.0% through file — unusually late
+    [   4x]  peak at 13500.0% through file — unusually late
+    [   4x]  peak at 19400.0% through file — unusually late
+    [   4x]  peak at 16400.0% through file — unusually late
+    [   4x]  peak at 8400.0% through file — unusually late
+    [   4x]  peak at 23100.0% through file — unusually late
+    [   4x]  peak at 12600.0% through file — unusually late
+    [   4x]  peak at 17800.0% through file — unusually late
+    [   4x]  peak at 13600.0% through file — unusually late
+    [   4x]  peak at 21800.0% through file — unusually late
+    [   4x]  peak at 22300.0% through file — unusually late
+    [   4x]  peak at 10800.0% through file — unusually late
+    [   4x]  peak at 5400.0% through file — unusually late
+    [   4x]  peak at 14400.0% through file — unusually late
+    [   4x]  peak at 16900.0% through file — unusually late
+    [   3x]  peak at 19700.0% through file — unusually late
+    [   3x]  peak at 31300.0% through file — unusually late
+    [   3x]  peak at 20600.0% through file — unusually late
+    [   3x]  peak at 7500.0% through file — unusually late
+    [   3x]  peak at 22000.0% through file — unusually late
+    [   3x]  peak at 15800.0% through file — unusually late
+    [   3x]  peak at 8900.0% through file — unusually late
+    [   3x]  peak at 21900.0% through file — unusually late
+    [   3x]  peak at 28800.0% through file — unusually late
+    [   3x]  peak at 9400.0% through file — unusually late
+    [   3x]  peak at 24500.0% through file — unusually late
+    [   3x]  peak at 12500.0% through file — unusually late
+    [   3x]  peak at 11500.0% through file — unusually late
+    [   3x]  peak at 17900.0% through file — unusually late
+    [   3x]  peak at 13700.0% through file — unusually late
+    [   3x]  peak at 25900.0% through file — unusually late
+    [   3x]  peak at 22600.0% through file — unusually late
+    [   3x]  peak at 19300.0% through file — unusually late
+    [   3x]  peak at 9600.0% through file — unusually late
+    [   3x]  peak at 11900.0% through file — unusually late
+    [   3x]  peak at 7000.0% through file — unusually late
+    [   3x]  peak at 15200.0% through file — unusually late
+    [   3x]  peak at 24000.0% through file — unusually late
+    [   3x]  peak at 14300.0% through file — unusually late
+    [   3x]  peak at 24800.0% through file — unusually late
+    [   3x]  peak at 15900.0% through file — unusually late
+    [   3x]  peak at 14000.0% through file — unusually late
+    [   3x]  peak at 15100.0% through file — unusually late
+    [   3x]  peak at 10500.0% through file — unusually late
+    [   3x]  peak at 17500.0% through file — unusually late
+    [   3x]  peak at 16700.0% through file — unusually late
+    [   3x]  peak at 14700.0% through file — unusually late
+    [   3x]  peak at 33600.0% through file — unusually late
+    [   3x]  peak at 20300.0% through file — unusually late
+    [   3x]  peak at 6600.0% through file — unusually late
+    [   3x]  peak at 30500.0% through file — unusually late
+    [   3x]  peak at 14200.0% through file — unusually late
+    [   3x]  peak at 18300.0% through file — unusually late
+    [   3x]  peak at 19000.0% through file — unusually late
+    [   3x]  peak at 13800.0% through file — unusually late
+    [   2x]  peak at 26600.0% through file — unusually late
+    [   2x]  peak at 18700.0% through file — unusually late
+    [   2x]  peak at 10200.0% through file — unusually late
+    [   2x]  peak at 23000.0% through file — unusually late
+    [   2x]  peak at 11700.0% through file — unusually late
+    [   2x]  peak at 20400.0% through file — unusually late
+    [   2x]  peak at 9000.0% through file — unusually late
+    [   2x]  peak at 33500.0% through file — unusually late
+    [   2x]  peak at 30600.0% through file — unusually late
+    [   2x]  peak at 32400.0% through file — unusually late
+    [   2x]  peak at 6700.0% through file — unusually late
+    [   2x]  peak at 20500.0% through file — unusually late
+    [   2x]  peak at 16300.0% through file — unusually late
+    [   2x]  peak at 21700.0% through file — unusually late
+    [   2x]  peak at 18100.0% through file — unusually late
+    [   2x]  peak at 26300.0% through file — unusually late
+    [   2x]  peak at 29300.0% through file — unusually late
+    [   2x]  peak at 17700.0% through file — unusually late
+    [   2x]  peak at 15300.0% through file — unusually late
+    [   2x]  peak at 7900.0% through file — unusually late
+    [   2x]  peak at 27800.0% through file — unusually late
+    [   2x]  peak at 16800.0% through file — unusually late
+    [   2x]  peak at 25600.0% through file — unusually late
+    [   2x]  peak at 13000.0% through file — unusually late
+    [   2x]  peak at 15500.0% through file — unusually late
+    [   2x]  peak at 11000.0% through file — unusually late
+    [   2x]  peak at 14100.0% through file — unusually late
+    [   2x]  peak at 32600.0% through file — unusually late
+    [   2x]  peak at 13100.0% through file — unusually late
+    [   2x]  peak at 8100.0% through file — unusually late
+    [   2x]  peak at 7600.0% through file — unusually late
+    [   2x]  peak at 25700.0% through file — unusually late
+    [   2x]  peak at 10000.0% through file — unusually late
+    [   2x]  peak at 19900.0% through file — unusually late
+    [   2x]  peak at 7700.0% through file — unusually late
+    [   2x]  peak at 22200.0% through file — unusually late
+    [   2x]  peak at 27300.0% through file — unusually late
+    [   2x]  peak at 15000.0% through file — unusually late
+    [   2x]  peak at 21500.0% through file — unusually late
+    [   2x]  peak at 8600.0% through file — unusually late
+    [   2x]  peak at 25100.0% through file — unusually late
+    [   2x]  peak at 31600.0% through file — unusually late
+    [   2x]  peak at 34600.0% through file — unusually late
+    [   2x]  peak at 13900.0% through file — unusually late
+    [   2x]  peak at 7200.0% through file — unusually late
+    [   2x]  peak at 25000.0% through file — unusually late
+    [   2x]  peak at 11300.0% through file — unusually late
+    [   2x]  peak at 31400.0% through file — unusually late
+    [   2x]  peak at 8000.0% through file — unusually late
+    [   2x]  peak at 23300.0% through file — unusually late
+    [   2x]  peak at 11800.0% through file — unusually late
+    [   2x]  peak at 5000.0% through file — unusually late
+    [   2x]  peak at 10600.0% through file — unusually late
+    [   2x]  peak at 24600.0% through file — unusually late
+    [   2x]  peak at 32300.0% through file — unusually late
+    [   2x]  peak at 9500.0% through file — unusually late
+    [   2x]  peak at 19600.0% through file — unusually late
+    [   2x]  peak at 10100.0% through file — unusually late
+    [   2x]  peak at 25200.0% through file — unusually late
+    [   2x]  peak at 26400.0% through file — unusually late
+    [   2x]  peak at 33700.0% through file — unusually late
+    [   2x]  peak at 19100.0% through file — unusually late
+    [   2x]  peak at 25300.0% through file — unusually late
+    [   2x]  peak at 28000.0% through file — unusually late
+    [   2x]  peak at 4200.0% through file — unusually late
+    [   2x]  peak at 10400.0% through file — unusually late
+    [   2x]  peak at 27000.0% through file — unusually late
+    [   2x]  peak at 10300.0% through file — unusually late
+    [   2x]  peak at 27400.0% through file — unusually late
+    [   2x]  peak at 21400.0% through file — unusually late
+    [   1x]  peak at 35600.0% through file — unusually late
+    [   1x]  peak at 4700.0% through file — unusually late
+    [   1x]  peak at 33000.0% through file — unusually late
+    [   1x]  peak at 14600.0% through file — unusually late
+    [   1x]  peak at 12400.0% through file — unusually late
+    [   1x]  peak at 1000.0% through file — unusually late
+    [   1x]  peak at 4900.0% through file — unusually late
+    [   1x]  peak at 27700.0% through file — unusually late
+    [   1x]  peak at 22400.0% through file — unusually late
+    [   1x]  peak at 21100.0% through file — unusually late
+    [   1x]  peak at 31500.0% through file — unusually late
+    [   1x]  peak at 40500.0% through file — unusually late
+    [   1x]  peak at 32500.0% through file — unusually late
+    [   1x]  peak at 33100.0% through file — unusually late
+    [   1x]  peak at 35300.0% through file — unusually late
+    [   1x]  peak at 32000.0% through file — unusually late
+    [   1x]  peak at 29600.0% through file — unusually late
+    [   1x]  peak at 42100.0% through file — unusually late
+    [   1x]  peak at 44200.0% through file — unusually late
+    [   1x]  peak at 31000.0% through file — unusually late
+    [   1x]  peak at 34700.0% through file — unusually late
+    [   1x]  peak at 10900.0% through file — unusually late
+    [   1x]  peak at 22800.0% through file — unusually late
+    [   1x]  peak at 22700.0% through file — unusually late
+    [   1x]  peak at 3500.0% through file — unusually late
+    [   1x]  peak at 6100.0% through file — unusually late
+    [   1x]  peak at 16000.0% through file — unusually late
+    [   1x]  peak at 5600.0% through file — unusually late
+    [   1x]  peak at 13200.0% through file — unusually late
+    [   1x]  peak at 28200.0% through file — unusually late
+    [   1x]  peak at 8200.0% through file — unusually late
+    [   1x]  peak at 21000.0% through file — unusually late
+    [   1x]  peak at 18200.0% through file — unusually late
+    [   1x]  peak at 22100.0% through file — unusually late
+    [   1x]  peak at 18800.0% through file — unusually late
+    [   1x]  peak at 33800.0% through file — unusually late
+    [   1x]  peak at 27200.0% through file — unusually late
+    [   1x]  peak at 34800.0% through file — unusually late
+    [   1x]  peak at 15600.0% through file — unusually late
+    [   1x]  peak at 6900.0% through file — unusually late
+    [   1x]  peak at 31800.0% through file — unusually late
+    [   1x]  peak at 20700.0% through file — unusually late
+    [   1x]  peak at 11400.0% through file — unusually late
+    [   1x]  peak at 26900.0% through file — unusually late
+    [   1x]  peak at 21600.0% through file — unusually late
+    [   1x]  peak at 9900.0% through file — unusually late
+    [   1x]  peak at 21200.0% through file — unusually late
+    [   1x]  peak at 44100.0% through file — unusually late
+    [   1x]  peak at 36800.0% through file — unusually late
+    [   1x]  peak at 9200.0% through file — unusually late
+    [   1x]  peak at 19500.0% through file — unusually late
+    [   1x]  peak at 6800.0% through file — unusually late
+    [   1x]  peak at 25800.0% through file — unusually late
+    [   1x]  peak at 30400.0% through file — unusually late
+    [   1x]  peak at 29700.0% through file — unusually late
+    [   1x]  peak at 42000.0% through file — unusually late
+    [   1x]  peak at 22500.0% through file — unusually late
+    [   1x]  peak at 12800.0% through file — unusually late
+    [   1x]  peak at 30700.0% through file — unusually late
+    [   1x]  peak at 16500.0% through file — unusually late
+    [   1x]  peak at 40200.0% through file — unusually late
+    [   1x]  peak at 29100.0% through file — unusually late
+    [   1x]  peak at 37700.0% through file — unusually late
+    [   1x]  peak at 13400.0% through file — unusually late
+    [   1x]  peak at 38200.0% through file — unusually late
+    [   1x]  peak at 9100.0% through file — unusually late
+    [   1x]  peak at 12000.0% through file — unusually late
+    [   1x]  peak at 16600.0% through file — unusually late
+    [   1x]  peak at 6300.0% through file — unusually late
+    [   1x]  peak at 23400.0% through file — unusually late
+    [   1x]  peak at 20800.0% through file — unusually late
+    [   1x]  peak at 35500.0% through file — unusually late
+    [   1x]  peak at 24300.0% through file — unusually late
+    [   1x]  peak at 28700.0% through file — unusually late
+    [   1x]  peak at 11100.0% through file — unusually late
+    [   1x]  peak at 23500.0% through file — unusually late
+    [   1x]  peak at 23700.0% through file — unusually late
+    [   1x]  peak at 15700.0% through file — unusually late
+    [   1x]  peak at 6000.0% through file — unusually late
+    [   1x]  peak at 26700.0% through file — unusually late
+    [   1x]  peak at 24100.0% through file — unusually late
+    [   1x]  peak at 8800.0% through file — unusually late
+    [   1x]  peak at 31200.0% through file — unusually late
+    [   1x]  peak at 24200.0% through file — unusually late
+    [   1x]  peak at 25500.0% through file — unusually late
+    [   1x]  peak at 9700.0% through file — unusually late
+    [   1x]  peak at 4300.0% through file — unusually late
+    [   1x]  peak at 14900.0% through file — unusually late
+    [   1x]  peak at 3800.0% through file — unusually late
+    [   1x]  peak at 17300.0% through file — unusually late
+    [   1x]  peak at 14500.0% through file — unusually late
+    [   1x]  peak at 9800.0% through file — unusually late
+    [   1x]  peak at 5900.0% through file — unusually late
+    [   1x]  peak at 23900.0% through file — unusually late
+    [   1x]  peak at 29200.0% through file — unusually late
+    [   1x]  peak at 26200.0% through file — unusually late
+    [   1x]  peak at 1900.0% through file — unusually late
+    [   1x]  peak at 14800.0% through file — unusually late
+    [   1x]  peak at 3400.0% through file — unusually late
+    [   1x]  peak at 12900.0% through file — unusually late
+    [   1x]  peak at 16100.0% through file — unusually late
+    [   1x]  peak at 35200.0% through file — unusually late
+    [   1x]  peak at 18500.0% through file — unusually late
+    [   1x]  peak at 15400.0% through file — unusually late
+    [   1x]  peak at 7100.0% through file — unusually late
+    [   1x]  peak at 17600.0% through file — unusually late
+    [   1x]  peak at 5300.0% through file — unusually late
+    [   1x]  peak at 28400.0% through file — unusually late
+    [   1x]  peak at 17200.0% through file — unusually late
+    [   1x]  peak at 28900.0% through file — unusually late
+    [   1x]  peak at 26500.0% through file — unusually late
+    [   1x]  peak at 35100.0% through file — unusually late
+    [   1x]  peak at 4600.0% through file — unusually late
+    [   1x]  peak at 18400.0% through file — unusually late
+    [   1x]  load error: 'fs is not a file in the archive'
+    [   1x]  peak at 16200.0% through file — unusually late
+    [   1x]  peak at 19200.0% through file — unusually late
+    [   1x]  peak at 11600.0% through file — unusually late
+    [   1x]  peak at 20900.0% through file — unusually late
+    [   1x]  peak at 24700.0% through file — unusually late
+    [   1x]  peak at 30000.0% through file — unusually late
+    [   1x]  peak at 26800.0% through file — unusually late
+    [   1x]  peak at 19800.0% through file — unusually late
+    [   1x]  peak at 52600.0% through file — unusually late
+
+────────────────────────────────────────────────────────────
+RIRs — TEST   (config/valid_rir.txt)
+────────────────────────────────────────────────────────────
+  Total in list: 818   Sampled: 500
+  On-disk sample rates:
+     44100 Hz    461 files  (92.2%)  ✓
+    unknown Hz     39 files  (7.8%)  ✗ WRONG
+
+  RT60 T20 (s): no data
+  RT60 > CTF window (1.393s):  0 / 0  (0.0%)
+
+  File duration (s):
+    n=461  mean=0.000  std=0.000
+    min=0.000  p5=0.000  p25=0.000  median=0.000  p75=0.000  p95=0.000  max=0.000
+
+  Files with issues: 500 / 500
+    [  39x]  load error:
+    [   6x]  peak at 14300.0% through file — unusually late
+    [   5x]  peak at 9100.0% through file — unusually late
+    [   5x]  peak at 10500.0% through file — unusually late
+    [   5x]  peak at 11700.0% through file — unusually late
+    [   5x]  peak at 11000.0% through file — unusually late
+    [   4x]  peak at 7600.0% through file — unusually late
+    [   4x]  peak at 13800.0% through file — unusually late
+    [   4x]  peak at 19900.0% through file — unusually late
+    [   4x]  peak at 10000.0% through file — unusually late
+    [   4x]  peak at 12400.0% through file — unusually late
+    [   4x]  peak at 19000.0% through file — unusually late
+    [   4x]  peak at 15100.0% through file — unusually late
+    [   4x]  peak at 16200.0% through file — unusually late
+    [   4x]  peak at 23600.0% through file — unusually late
+    [   4x]  peak at 13600.0% through file — unusually late
+    [   4x]  peak at 17000.0% through file — unusually late
+    [   4x]  peak at 22200.0% through file — unusually late
+    [   4x]  peak at 8400.0% through file — unusually late
+    [   4x]  peak at 20500.0% through file — unusually late
+    [   4x]  peak at 19200.0% through file — unusually late
+    [   4x]  peak at 18100.0% through file — unusually late
+    [   4x]  peak at 24600.0% through file — unusually late
+    [   3x]  peak at 6100.0% through file — unusually late
+    [   3x]  peak at 23400.0% through file — unusually late
+    [   3x]  peak at 12700.0% through file — unusually late
+    [   3x]  peak at 18500.0% through file — unusually late
+    [   3x]  peak at 11300.0% through file — unusually late
+    [   3x]  peak at 18300.0% through file — unusually late
+    [   3x]  peak at 15800.0% through file — unusually late
+    [   3x]  peak at 21700.0% through file — unusually late
+    [   3x]  peak at 17400.0% through file — unusually late
+    [   3x]  peak at 16800.0% through file — unusually late
+    [   3x]  peak at 24700.0% through file — unusually late
+    [   3x]  peak at 32300.0% through file — unusually late
+    [   3x]  peak at 23300.0% through file — unusually late
+    [   3x]  peak at 28700.0% through file — unusually late
+    [   3x]  peak at 20700.0% through file — unusually late
+    [   3x]  peak at 26400.0% through file — unusually late
+    [   3x]  peak at 7700.0% through file — unusually late
+    [   3x]  peak at 23800.0% through file — unusually late
+    [   3x]  peak at 14400.0% through file — unusually late
+    [   3x]  peak at 12300.0% through file — unusually late
+    [   3x]  peak at 19400.0% through file — unusually late
+    [   3x]  peak at 21100.0% through file — unusually late
+    [   3x]  peak at 19600.0% through file — unusually late
+    [   3x]  peak at 27400.0% through file — unusually late
+    [   3x]  peak at 18200.0% through file — unusually late
+    [   3x]  peak at 14100.0% through file — unusually late
+    [   3x]  peak at 23900.0% through file — unusually late
+    [   3x]  peak at 16000.0% through file — unusually late
+    [   3x]  peak at 32000.0% through file — unusually late
+    [   3x]  peak at 16600.0% through file — unusually late
+    [   3x]  peak at 12100.0% through file — unusually late
+    [   3x]  peak at 22800.0% through file — unusually late
+    [   3x]  peak at 18600.0% through file — unusually late
+    [   3x]  peak at 13100.0% through file — unusually late
+    [   3x]  peak at 17600.0% through file — unusually late
+    [   3x]  peak at 13900.0% through file — unusually late
+    [   3x]  peak at 11400.0% through file — unusually late
+    [   3x]  peak at 31900.0% through file — unusually late
+    [   3x]  peak at 14700.0% through file — unusually late
+    [   3x]  peak at 6400.0% through file — unusually late
+    [   3x]  peak at 9500.0% through file — unusually late
+    [   2x]  peak at 10100.0% through file — unusually late
+    [   2x]  peak at 8900.0% through file — unusually late
+    [   2x]  peak at 13500.0% through file — unusually late
+    [   2x]  peak at 15300.0% through file — unusually late
+    [   2x]  peak at 25500.0% through file — unusually late
+    [   2x]  peak at 17100.0% through file — unusually late
+    [   2x]  peak at 31400.0% through file — unusually late
+    [   2x]  peak at 6800.0% through file — unusually late
+    [   2x]  peak at 26200.0% through file — unusually late
+    [   2x]  peak at 14500.0% through file — unusually late
+    [   2x]  peak at 24300.0% through file — unusually late
+    [   2x]  peak at 30800.0% through file — unusually late
+    [   2x]  peak at 16700.0% through file — unusually late
+    [   2x]  peak at 29500.0% through file — unusually late
+    [   2x]  peak at 17800.0% through file — unusually late
+    [   2x]  peak at 10300.0% through file — unusually late
+    [   2x]  peak at 25300.0% through file — unusually late
+    [   2x]  peak at 28500.0% through file — unusually late
+    [   2x]  peak at 18900.0% through file — unusually late
+    [   2x]  peak at 24800.0% through file — unusually late
+    [   2x]  peak at 14900.0% through file — unusually late
+    [   2x]  peak at 19300.0% through file — unusually late
+    [   2x]  peak at 38400.0% through file — unusually late
+    [   2x]  peak at 15200.0% through file — unusually late
+    [   2x]  peak at 11200.0% through file — unusually late
+    [   2x]  peak at 24400.0% through file — unusually late
+    [   2x]  peak at 6300.0% through file — unusually late
+    [   2x]  peak at 8200.0% through file — unusually late
+    [   2x]  peak at 30600.0% through file — unusually late
+    [   2x]  peak at 12600.0% through file — unusually late
+    [   2x]  peak at 20600.0% through file — unusually late
+    [   2x]  peak at 7500.0% through file — unusually late
+    [   2x]  peak at 14600.0% through file — unusually late
+    [   2x]  peak at 19500.0% through file — unusually late
+    [   2x]  peak at 9200.0% through file — unusually late
+    [   2x]  peak at 37800.0% through file — unusually late
+    [   2x]  peak at 27200.0% through file — unusually late
+    [   2x]  peak at 8500.0% through file — unusually late
+    [   2x]  peak at 13400.0% through file — unusually late
+    [   2x]  peak at 23000.0% through file — unusually late
+    [   2x]  peak at 31500.0% through file — unusually late
+    [   2x]  peak at 15900.0% through file — unusually late
+    [   2x]  peak at 7200.0% through file — unusually late
+    [   2x]  peak at 7000.0% through file — unusually late
+    [   2x]  peak at 21900.0% through file — unusually late
+    [   2x]  peak at 31600.0% through file — unusually late
+    [   2x]  peak at 13300.0% through file — unusually late
+    [   2x]  peak at 11100.0% through file — unusually late
+    [   2x]  peak at 29700.0% through file — unusually late
+    [   2x]  peak at 24200.0% through file — unusually late
+    [   2x]  peak at 19800.0% through file — unusually late
+    [   2x]  peak at 10700.0% through file — unusually late
+    [   2x]  peak at 22100.0% through file — unusually late
+    [   2x]  peak at 11900.0% through file — unusually late
+    [   2x]  peak at 21800.0% through file — unusually late
+    [   2x]  peak at 25700.0% through file — unusually late
+    [   2x]  peak at 26000.0% through file — unusually late
+    [   2x]  peak at 21200.0% through file — unusually late
+    [   2x]  peak at 25000.0% through file — unusually late
+    [   2x]  peak at 12800.0% through file — unusually late
+    [   2x]  peak at 22300.0% through file — unusually late
+    [   2x]  peak at 23500.0% through file — unusually late
+    [   2x]  peak at 15700.0% through file — unusually late
+    [   2x]  peak at 28900.0% through file — unusually late
+    [   1x]  peak at 42000.0% through file — unusually late
+    [   1x]  peak at 23100.0% through file — unusually late
+    [   1x]  peak at 9000.0% through file — unusually late
+    [   1x]  peak at 27700.0% through file — unusually late
+    [   1x]  peak at 32500.0% through file — unusually late
+    [   1x]  peak at 3800.0% through file — unusually late
+    [   1x]  peak at 6200.0% through file — unusually late
+    [   1x]  peak at 21300.0% through file — unusually late
+    [   1x]  peak at 44700.0% through file — unusually late
+    [   1x]  peak at 45100.0% through file — unusually late
+    [   1x]  peak at 3600.0% through file — unusually late
+    [   1x]  peak at 3700.0% through file — unusually late
+    [   1x]  peak at 26500.0% through file — unusually late
+    [   1x]  peak at 25600.0% through file — unusually late
+    [   1x]  peak at 27900.0% through file — unusually late
+    [   1x]  peak at 40200.0% through file — unusually late
+    [   1x]  peak at 34500.0% through file — unusually late
+    [   1x]  peak at 12200.0% through file — unusually late
+    [   1x]  peak at 17500.0% through file — unusually late
+    [   1x]  peak at 29800.0% through file — unusually late
+    [   1x]  peak at 20800.0% through file — unusually late
+    [   1x]  peak at 14000.0% through file — unusually late
+    [   1x]  peak at 3900.0% through file — unusually late
+    [   1x]  peak at 30000.0% through file — unusually late
+    [   1x]  peak at 39900.0% through file — unusually late
+    [   1x]  peak at 25200.0% through file — unusually late
+    [   1x]  peak at 6700.0% through file — unusually late
+    [   1x]  peak at 21600.0% through file — unusually late
+    [   1x]  peak at 36400.0% through file — unusually late
+    [   1x]  peak at 29400.0% through file — unusually late
+    [   1x]  peak at 20300.0% through file — unusually late
+    [   1x]  peak at 12900.0% through file — unusually late
+    [   1x]  peak at 2900.0% through file — unusually late
+    [   1x]  peak at 22000.0% through file — unusually late
+    [   1x]  peak at 9300.0% through file — unusually late
+    [   1x]  peak at 26300.0% through file — unusually late
+    [   1x]  peak at 23700.0% through file — unusually late
+    [   1x]  peak at 5400.0% through file — unusually late
+    [   1x]  peak at 8100.0% through file — unusually late
+    [   1x]  peak at 33300.0% through file — unusually late
+    [   1x]  peak at 29600.0% through file — unusually late
+    [   1x]  peak at 36700.0% through file — unusually late
+    [   1x]  peak at 15500.0% through file — unusually late
+    [   1x]  peak at 10400.0% through file — unusually late
+    [   1x]  peak at 19700.0% through file — unusually late
+    [   1x]  peak at 30200.0% through file — unusually late
+    [   1x]  peak at 5300.0% through file — unusually late
+    [   1x]  peak at 32700.0% through file — unusually late
+    [   1x]  peak at 27000.0% through file — unusually late
+    [   1x]  peak at 9700.0% through file — unusually late
+    [   1x]  peak at 27800.0% through file — unusually late
+    [   1x]  peak at 18700.0% through file — unusually late
+    [   1x]  peak at 35500.0% through file — unusually late
+    [   1x]  peak at 28600.0% through file — unusually late
+    [   1x]  peak at 44200.0% through file — unusually late
+    [   1x]  peak at 14200.0% through file — unusually late
+    [   1x]  peak at 29000.0% through file — unusually late
+    [   1x]  peak at 28000.0% through file — unusually late
+    [   1x]  peak at 4100.0% through file — unusually late
+    [   1x]  peak at 16900.0% through file — unusually late
+    [   1x]  peak at 32600.0% through file — unusually late
+    [   1x]  peak at 5000.0% through file — unusually late
+    [   1x]  peak at 14800.0% through file — unusually late
+    [   1x]  peak at 11800.0% through file — unusually late
+    [   1x]  peak at 33700.0% through file — unusually late
+    [   1x]  peak at 20000.0% through file — unusually late
+    [   1x]  peak at 35600.0% through file — unusually late
+    [   1x]  peak at 24500.0% through file — unusually late
+    [   1x]  peak at 23200.0% through file — unusually late
+    [   1x]  peak at 34700.0% through file — unusually late
+    [   1x]  peak at 18800.0% through file — unusually late
+    [   1x]  peak at 37700.0% through file — unusually late
+    [   1x]  peak at 38300.0% through file — unusually late
+    [   1x]  peak at 10200.0% through file — unusually late
+    [   1x]  peak at 31100.0% through file — unusually late
+    [   1x]  peak at 5900.0% through file — unusually late
+    [   1x]  peak at 22900.0% through file — unusually late
+    [   1x]  peak at 26800.0% through file — unusually late
+    [   1x]  peak at 26900.0% through file — unusually late
+    [   1x]  peak at 31300.0% through file — unusually late
+    [   1x]  peak at 19100.0% through file — unusually late
+    [   1x]  peak at 25800.0% through file — unusually late
+    [   1x]  peak at 36800.0% through file — unusually late
+    [   1x]  peak at 26600.0% through file — unusually late
+    [   1x]  peak at 29300.0% through file — unusually late
+    [   1x]  peak at 35000.0% through file — unusually late
+    [   1x]  peak at 40000.0% through file — unusually late
+    [   1x]  peak at 22400.0% through file — unusually late
+    [   1x]  peak at 29900.0% through file — unusually late
+    [   1x]  peak at 20100.0% through file — unusually late
+    [   1x]  peak at 39800.0% through file — unusually late
+    [   1x]  peak at 52600.0% through file — unusually late
+    [   1x]  peak at 17300.0% through file — unusually late
+    [   1x]  peak at 33400.0% through file — unusually late
+    [   1x]  peak at 16300.0% through file — unusually late
+    [   1x]  peak at 21500.0% through file — unusually late
+    [   1x]  peak at 18000.0% through file — unusually late
+    [   1x]  peak at 30700.0% through file — unusually late
+    [   1x]  peak at 24900.0% through file — unusually late
+    [   1x]  peak at 25900.0% through file — unusually late
+    [   1x]  peak at 8000.0% through file — unusually late
+    [   1x]  peak at 80800.0% through file — unusually late
+    [   1x]  peak at 20400.0% through file — unusually late
+    [   1x]  peak at 34600.0% through file — unusually late
+    [   1x]  peak at 11500.0% through file — unusually late
+    [   1x]  peak at 9900.0% through file — unusually late
+    [   1x]  peak at 28200.0% through file — unusually late
+    [   1x]  peak at 30900.0% through file — unusually late
+    [   1x]  peak at 39500.0% through file — unusually late
+    [   1x]  peak at 10900.0% through file — unusually late
+    [   1x]  peak at 4300.0% through file — unusually late
+    [   1x]  peak at 3500.0% through file — unusually late
+    [   1x]  peak at 8800.0% through file — unusually late
+    [   1x]  peak at 16100.0% through file — unusually late
+    [   1x]  peak at 7400.0% through file — unusually late
+    [   1x]  peak at 32400.0% through file — unusually late
+
+────────────────────────────────────────────────────────────
+RT60 distribution plot
+────────────────────────────────────────────────────────────
+
+────────────────────────────────────────────────────────────
+Speech   (config/train_spch.txt)
+────────────────────────────────────────────────────────────
+  Total: 300   Sampled: 200
+  On-disk sample rates:
+    unknown Hz    200 files  (100.0%)  ✗ WRONG
+
+  Files with issues: 200 / 200
+    [ 200x]  load error:
+
+  Peak amplitude: no data
+
+────────────────────────────────────────────────────────────
+Noise   (config/train_noise_stationary.txt)
+────────────────────────────────────────────────────────────
+  Total: 4   Sampled: 4
+  On-disk sample rates:
+    unknown Hz      4 files  (100.0%)  ✗ WRONG
+
+  Files with issues: 4 / 4
+    [   4x]  load error:
+
+────────────────────────────────────────────────────────────
+Pipeline sanity (5 random speech × RIR convolutions)
+────────────────────────────────────────────────────────────
+  Sample 1: ERROR — ("Unsupported backend 'soundfile' specified; ", "please select one of ['ffmpeg'] instead.")
+  Sample 2: ERROR — ("Unsupported backend 'soundfile' specified; ", "please select one of ['ffmpeg'] instead.")
+  Sample 3: ERROR — ("Unsupported backend 'soundfile' specified; ", "please select one of ['ffmpeg'] instead.")
+  Sample 4: ERROR — ("Unsupported backend 'soundfile' specified; ", "please select one of ['ffmpeg'] instead.")
+  Sample 5: ERROR — ("Unsupported backend 'soundfile' specified; ", "please select one of ['ffmpeg'] instead.")
+
+────────────────────────────────────────────────────────────
+CTF window coverage summary
+────────────────────────────────────────────────────────────
+  CTF window = 120 taps × 512 samples / 44100 Hz = 1.393 s
