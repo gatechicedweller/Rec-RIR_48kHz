@@ -210,3 +210,4 @@ __marimo__/
 #Datasets and Checkpoints
 runs/
 dataset/
+ckpt/
